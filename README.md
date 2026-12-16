@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Betzula</h1>
+<h1 align="center">Hi there 👋, I'm Kayra</h1>
 <h3 align="center">Full Stack Developer</h3>
 <p align="center"><i>"Only full stack developer, only web"</i></p>
 
