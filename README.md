@@ -1,19 +1,7 @@
-<h1 align="center">Hi there 👋, I'm Kayra</h1>
-<h3 align="center">Full Stack Developer</h3>
-<p align="center"><i>"Only full stack developer, only web"</i></p>
+# Hi, I'm Kayra
 
----
+Full stack web developer. I build web products end to end: backend, frontend and everything between.
 
-<h2 align="center">🚀 Tech Stack & Tools</h2>
+**Stack:** Python Â· React Â· Next.js Â· Node.js Â· PHP Â· Laravel Â· Docker
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,react,nextjs,nodejs,docker,html,css,js,php,laravel" alt="My Skills" />
-  </a>
-</p>
 
----
----
-
-  <img src="https://komarev.com/ghpvc/?username=k1yr5&label=Profile%20Views&color=bd93f9&style=for-the-badge" alt="Visitors Count" />
-</p>
