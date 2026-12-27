@@ -12,6 +12,8 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 
 ## Building at [VSForce](https://github.com/VSForce)
 
+All four extensions are on the [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/k1yr5).
+
 <p>
   <img align="left" src="./assets/mcpxray.png" width="52" height="52" alt="MCPXray">
   <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">VS Code</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@k1yr5/mcpxray">npm</a><br>
