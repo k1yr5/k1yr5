@@ -12,11 +12,11 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 
 ## Building at [VSForce](https://github.com/VSForce)
 
-All four extensions are on the [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/k1yr5).
+All four extensions are on the [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/k1yr5) and on Open VSX.
 
 <p>
   <img align="left" src="./assets/mcpxray.png" width="52" height="52" alt="MCPXray">
-  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">VS Code</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@k1yr5/mcpxray">npm</a><br>
+  <strong><a href="https://github.com/VSForce/mcpxray">MCPXray</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray">VS Code</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/mcpxray">Open VSX</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@k1yr5/mcpxray">npm</a><br>
   See which MCP servers silently eat your context window. Local token profiler, secret audit, and switchboard.
 </p>
 
@@ -24,7 +24,7 @@ All four extensions are on the [VS Code Marketplace](https://marketplace.visuals
 
 <p>
   <img align="left" src="./assets/howcode.png" width="52" height="52" alt="HOWCODE">
-  <strong><a href="https://github.com/VSForce/howcode">HOWCODE</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode">VS Code</a><br>
+  <strong><a href="https://github.com/VSForce/howcode">HOWCODE</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode">VS Code</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/howcode">Open VSX</a><br>
   Check a function’s Git history, deletion impact, dead code, and circular dependencies locally.
 </p>
 
@@ -32,7 +32,7 @@ All four extensions are on the [VS Code Marketplace](https://marketplace.visuals
 
 <p>
   <img align="left" src="./assets/db-navigator.png" width="52" height="52" alt="DB Navigator">
-  <strong><a href="https://github.com/VSForce/vscode-db-navigator">DB Navigator</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator">VS Code</a><br>
+  <strong><a href="https://github.com/VSForce/vscode-db-navigator">DB Navigator</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator">VS Code</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/db-navigator">Open VSX</a><br>
   Browse MySQL, PostgreSQL, and SQLite tables, inspect schemas, and run SQL queries inside VS Code.
 </p>
 
@@ -40,7 +40,7 @@ All four extensions are on the [VS Code Marketplace](https://marketplace.visuals
 
 <p>
   <img align="left" src="./assets/deadwood.png" width="52" height="52" alt="Deadwood">
-  <strong><a href="https://github.com/VSForce/Deadwood">Deadwood</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.deadwood">VS Code</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/Deadwood/tree/main/apps/mcp">MCP</a><br>
+  <strong><a href="https://github.com/VSForce/Deadwood">Deadwood</a></strong> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=k1yr5.deadwood">VS Code</a> &nbsp;·&nbsp; <a href="https://open-vsx.org/extension/k1yr5/deadwood">Open VSX</a> &nbsp;·&nbsp; <a href="https://github.com/VSForce/Deadwood/tree/main/apps/mcp">MCP</a><br>
   Find unused imports, unused declarations, and unreachable files in JavaScript and TypeScript.
 </p>
 
