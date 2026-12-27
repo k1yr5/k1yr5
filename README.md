@@ -51,6 +51,12 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 - **[binlens-mcp](https://github.com/k1yr5/binlens-mcp)**: Pure-Python MCP server and CLI for static binary triage: PE/ELF/Mach-O headers, strings, imports, entropy, IOCs and YARA-lite scans.
 - **[fleetdeck](https://github.com/k1yr5/fleetdeck)**: Run a fleet of coding-agent CLIs on one task, each in its own git worktree, then compare results and merge the winner.
 - **[millmesh](https://github.com/k1yr5/millmesh)**: A 350 KiB pure-Rust CAD kernel for agents: parametric 3D modeling, CSG, STL/OBJ export, CLI and MCP server.
+- **[skein](https://github.com/k1yr5/skein)**: Any codebase unknotted into a queryable graph of files, symbols and calls, stored in one SQLite file. CLI, MCP server and interactive viewer; no vector store.
+- **[chart-design](https://github.com/k1yr5/chart-design)**: Editorial data charts for coding agents, as self-contained HTML + SVG. 25 templates, a chart chooser that reads your CSV, zero dependencies. [Live demo](https://k1yr5.github.io/chart-design/).
+- **[sentinel-rt](https://github.com/k1yr5/sentinel-rt)**: Autonomous pentest agent with receipts: scope-enforced recon, safe checks, and every finding re-requested for fresh proof in a SHA-256 sealed report. Stdlib Python.
+- **[winpulse](https://github.com/k1yr5/winpulse)**: Windows Task Manager with a rewind buffer. Native Rust TUI and JSON CLI: process tree, sparklines, 720-sample history ring, critical-PID kill guards.
+- **[sayclick](https://github.com/k1yr5/sayclick)**: Open-source voice + screen computer-use agent that works with any model, cloud or fully local. Dry-run first, every action traced.
+- **[reelforge](https://github.com/k1yr5/reelforge)**: Launch videos from typed code, directed by your coding agent: deterministic frame HTML, interactive preview, MP4 via headless Chrome and ffmpeg.
 
 ---
 
