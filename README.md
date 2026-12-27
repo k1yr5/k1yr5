@@ -47,7 +47,7 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 ## More projects
 
 - **[keel-skills](https://github.com/k1yr5/keel-skills)**: 20 linted guardrail skills for coding agents, plus a zero-dependency Python CLI to install, lint and benchmark them.
-- **[oh-my-no-ai](https://github.com/k1yr5/oh-my-no-ai)**: Anti-slop skill pack for coding agents: four human-crafted writing and UI skills plus a zero-dependency scanner that flags AI tells in your files. [Live demo](https://k1yr5.github.io/oh-my-no-ai/).
+- **[oh-my-no-ai](https://github.com/k1yr5/oh-my-no-ai)**: Anti-slop skill pack for coding agents: four human-crafted skills for writing, UI and code review, plus a zero-dependency scanner that flags AI tells in your files. [Live demo](https://k1yr5.github.io/oh-my-no-ai/).
 - **[pocketagent](https://github.com/k1yr5/pocketagent)**: Control coding-agent CLIs from your phone over LAN or Tailscale. QR pairing, live stream, diff view and an installable PWA.
 - **[binlens-mcp](https://github.com/k1yr5/binlens-mcp)**: Pure-Python MCP server and CLI for static binary triage: PE/ELF/Mach-O headers, strings, imports, entropy, IOCs and YARA-lite scans.
 - **[fleetdeck](https://github.com/k1yr5/fleetdeck)**: Run a fleet of coding-agent CLIs on one task, each in its own git worktree, then compare results and merge the winner.
