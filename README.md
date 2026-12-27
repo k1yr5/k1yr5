@@ -7,7 +7,7 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,php,laravel,react,nextjs,docker,mysql,postgres,sqlite&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,rust,php,laravel,react,nextjs,docker,mysql,postgres,sqlite&theme=dark" alt="Tech Stack" />
 </p>
 
 ## Building at [VSForce](https://github.com/VSForce)
@@ -43,6 +43,14 @@ Backend-focused full-stack developer building local-first developer tools, VS Co
 </p>
 
 <br clear="left">
+
+## More projects
+
+- **[keel-skills](https://github.com/k1yr5/keel-skills)**: 20 linted guardrail skills for coding agents, plus a zero-dependency Python CLI to install, lint and benchmark them.
+- **[pocketagent](https://github.com/k1yr5/pocketagent)**: Control coding-agent CLIs from your phone over LAN or Tailscale. QR pairing, live stream, diff view and an installable PWA.
+- **[binlens-mcp](https://github.com/k1yr5/binlens-mcp)**: Pure-Python MCP server and CLI for static binary triage: PE/ELF/Mach-O headers, strings, imports, entropy, IOCs and YARA-lite scans.
+- **[fleetdeck](https://github.com/k1yr5/fleetdeck)**: Run a fleet of coding-agent CLIs on one task, each in its own git worktree, then compare results and merge the winner.
+- **[millmesh](https://github.com/k1yr5/millmesh)**: A 350 KiB pure-Rust CAD kernel for agents: parametric 3D modeling, CSG, STL/OBJ export, CLI and MCP server.
 
 ---
 
